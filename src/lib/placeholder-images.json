@@ -1,3 +1,70 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-background",
+      "description": "Scenic mountain valley at sunrise",
+      "imageUrl": "https://images.unsplash.com/photo-1622629924566-66ebba69cfc8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtb3VudGFpbiUyMHZhbGxleXxlbnwwfHx8fDE3NjIyNDA0Mzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mountain valley"
+    },
+    {
+      "id": "dest-europe",
+      "description": "The Eiffel Tower in Paris, France",
+      "imageUrl": "https://images.unsplash.com/photo-1492136344046-866c85e0bf04?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8RWlmZmVsJTIwVG93ZXJ8ZW58MHx8fHwxNzYyMTQ1OTU3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "Eiffel Tower"
+    },
+    {
+      "id": "dest-asia",
+      "description": "Ancient temples in Bagan, Myanmar",
+      "imageUrl": "https://images.unsplash.com/photo-1707789000156-66a0dd1197b0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxhbmNpZW50JTIwdGVtcGxlc3xlbnwwfHx8fDE3NjIyNDA0Mzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ancient temples"
+    },
+    {
+      "id": "dest-africa",
+      "description": "The Great Pyramids of Giza in Egypt",
+      "imageUrl": "https://images.unsplash.com/photo-1623674587543-9c7564de99d1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxweXJhbWlkcyUyMGdpemF8ZW58MHx8fHwxNzYyMjQwNDM3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pyramids giza"
+    },
+    {
+      "id": "dest-america",
+      "description": "The Statue of Liberty in New York City",
+      "imageUrl": "https://images.unsplash.com/photo-1645070242384-316fdc26ee09?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzdGF0dWUlMjBsaWJlcnR5fGVufDB8fHx8MTc2MjE4OTA0NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "statue liberty"
+    },
+    {
+      "id": "offer-italy",
+      "description": "A canal in Venice with gondolas",
+      "imageUrl": "https://images.unsplash.com/photo-1727001498963-4e26598dc486?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx2ZW5pY2UlMjBjYW5hbHxlbnwwfHx8fDE3NjIyNDA0Mzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "venice canal"
+    },
+    {
+      "id": "offer-thailand",
+      "description": "Long-tail boats on a beach in Thailand",
+      "imageUrl": "https://images.unsplash.com/photo-1704314315344-cd10b9779ce6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx0aGFpbGFuZCUyMGJlYWNofGVufDB8fHx8MTc2MjI0MDQzN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "thailand beach"
+    },
+    {
+      "id": "avatar-1",
+      "description": "Portrait of a smiling person",
+      "imageUrl": "https://images.unsplash.com/photo-1527980965255-d3b416303d12?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzbWlsaW5nJTIwcGVyc29ufGVufDB8fHx8MTc2MjE3ODQ1Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smiling person"
+    },
+    {
+      "id": "avatar-2",
+      "description": "Portrait of a person looking thoughtful",
+      "imageUrl": "https://images.unsplash.com/photo-1590086782792-42dd2350140d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjIxODcyNzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "avatar-3",
+      "description": "Portrait of a person outdoors",
+      "imageUrl": "https://images.unsplash.com/photo-1687960619494-5b55f6604d14?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwZXJzb24lMjBvdXRkb29yc3xlbnwwfHx8fDE3NjIyMDE5MjB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person outdoors"
+    },
+    {
+      "id": "avatar-4",
+      "description": "Close-up portrait of a person",
+      "imageUrl": "https://images.unsplash.com/photo-1582011715353-0dfce1542acc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cGVyc29uJTIwY2xvc2V1cHxlbnwwfHx8fDE3NjIxOTA0Nzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person closeup"
+    }
+  ]
 }
