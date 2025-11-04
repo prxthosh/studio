@@ -4,12 +4,12 @@ import { PlaceHolderImages } from '@/lib/placeholder-images';
 
 const testimonials = [
   {
-    name: 'Sarah L.',
+    name: 'David Billa',
     avatarId: 'avatar-3',
     quote: "The trip was perfectly organized. Wanderlust Explorer took care of everything, letting us just enjoy the moment. Can't wait for our next adventure with them!",
   },
   {
-    name: 'Michael B.',
+    name: 'Leo Das',
     avatarId: 'avatar-4',
     quote: 'An absolutely epic journey through the mountains. The custom itinerary was spot on, mixing challenging hikes with incredible cultural experiences. Highly recommended!',
   },
