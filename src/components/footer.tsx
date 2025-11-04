@@ -19,7 +19,7 @@ export default function Footer() {
               <Link href="https://www.instagram.com/exp.lorextravel/" target="_blank" rel="noopener noreferrer">
                 <Instagram className="h-6 w-6 text-muted-foreground hover:text-primary" />
               </Link>
-              <Link href="#" target="_blank" rel="noopener noreferrer">
+              <Link href="https://x.com/exp_lorextravel" target="_blank" rel="noopener noreferrer">
                 <Twitter className="h-6 w-6 text-muted-foreground hover:text-primary" />
               </Link>
               <Link href="#" target="_blank" rel="noopener noreferrer">
