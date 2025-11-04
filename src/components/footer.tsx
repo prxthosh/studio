@@ -1,4 +1,4 @@
-import { Plane } from 'lucide-react';
+import { Plane, Instagram, Twitter, Facebook } from 'lucide-react';
 import Link from 'next/link';
 
 export default function Footer() {
@@ -14,6 +14,17 @@ export default function Footer() {
             <div className="flex gap-4 text-muted-foreground">
               <Link href="#" className="hover:text-primary">Privacy Policy</Link>
               <Link href="#" className="hover:text-primary">Terms & Conditions</Link>
+            </div>
+             <div className="flex gap-4 mt-4">
+              <Link href="https://www.instagram.com/exp.lorextravel/" target="_blank" rel="noopener noreferrer">
+                <Instagram className="h-6 w-6 text-muted-foreground hover:text-primary" />
+              </Link>
+              <Link href="#" target="_blank" rel="noopener noreferrer">
+                <Twitter className="h-6 w-6 text-muted-foreground hover:text-primary" />
+              </Link>
+              <Link href="#" target="_blank" rel="noopener noreferrer">
+                <Facebook className="h-6 w-6 text-muted-foreground hover:text-primary" />
+              </Link>
             </div>
           </div>
           <div className="flex flex-col items-center md:items-end gap-1 text-sm text-muted-foreground">
