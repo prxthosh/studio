@@ -2,9 +2,9 @@
   "placeholderImages": [
     {
       "id": "hero-background",
-      "description": "Scenic mountain valley at sunrise",
-      "imageUrl": "https://images.unsplash.com/photo-1622629924566-66ebba69cfc8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtb3VudGFpbiUyMHZhbGxleXxlbnwwfHx8fDE3NjIyNDA0Mzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "mountain valley"
+      "description": "Tower Bridge in London at night",
+      "imageUrl": "https://storage.googleapis.com/aip-dev-dev-39a122.appspot.com/public/project_project-1721899933560/user_dwcBDsF234f19Ld2fA7r/1722271816654_london-bridge.png",
+      "imageHint": "london bridge"
     },
     {
       "id": "dest-europe",

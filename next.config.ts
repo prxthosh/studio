@@ -28,13 +28,19 @@ const nextConfig: NextConfig = {
         port: '',
         pathname: '/**',
       },
+      {
+        protocol: 'https',
+        hostname: 'storage.googleapis.com',
+        port: '',
+        pathname: '/**',
+      }
     ],
   },
   experimental: {
     serverActions: {
       bodySizeLimit: '2mb',
+      serverMinification: false,
     },
-    serverMinification: false,
   },
 };
 
