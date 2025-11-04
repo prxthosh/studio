@@ -22,7 +22,7 @@ export default function Header() {
       <div className="container flex h-16 items-center">
         <Link href="/" className="mr-6 flex items-center gap-2 font-bold">
           <Plane className="h-6 w-6 text-primary" />
-          <span className="hidden sm:inline-block font-headline">Wanderlust Explorer</span>
+          <span className="hidden sm:inline-block font-headline">explore travel</span>
         </Link>
 
         <nav className="hidden md:flex items-center gap-6 text-sm font-medium">

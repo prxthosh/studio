@@ -8,7 +8,7 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-center md:text-left">
           <div className="flex justify-center md:justify-start items-center gap-2">
             <Plane className="h-6 w-6 text-primary" />
-            <span className="font-bold font-headline">Wanderlust Explorer</span>
+            <span className="font-bold font-headline">explore travel</span>
           </div>
           <div className="flex flex-col items-center gap-2 text-sm">
             <div className="flex gap-4 text-muted-foreground">
@@ -22,7 +22,7 @@ export default function Footer() {
           </div>
         </div>
         <div className="text-center text-xs text-muted-foreground mt-8 pt-8 border-t">
-          © {new Date().getFullYear()} Wanderlust Explorer. All rights reserved.
+          © {new Date().getFullYear()} explore travel. All rights reserved.
         </div>
       </div>
     </footer>
