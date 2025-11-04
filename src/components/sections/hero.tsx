@@ -3,11 +3,8 @@
 import Image from 'next/image';
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
-import { PlaceHolderImages } from '@/lib/placeholder-images';
 
 export default function Hero() {
-  const heroImage = PlaceHolderImages.find(p => p.id === 'hero-background');
-
   return (
     <section className="relative h-[60vh] md:h-[calc(100vh-4rem)] w-full flex items-center justify-center text-center text-white">
       <Image
