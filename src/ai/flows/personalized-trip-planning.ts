@@ -55,14 +55,15 @@ Consider the user's interests, budget, and duration when planning the trip.
 Interests: {{{interests}}}
 Budget: {{{budget}}}
 Duration: {{{duration}}}
+{{#if destinationType}}
 Destination Type: {{{destinationType}}}
+{{/if}}
+{{#if travelStyle}}
 Travel Style: {{{travelStyle}}}
+{{/if}}
 
 Generate a trip itinerary that is tailored to the user's preferences. The itinerary should include specific destinations, activities, and recommendations. Be creative and engaging.
 `,
-  config: {
-    model: 'googleai/gemini-2.5-flash',
-  },
 });
 
 const generateTripItineraryFlow = ai.defineFlow(
